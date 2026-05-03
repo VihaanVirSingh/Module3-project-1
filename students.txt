@@ -1,0 +1,13 @@
+Student name - Class - Fav.subject - brief intro
+
+Roy          - XI A  - Maths       - My name is Roy . I am in class 11th. My favorite subject is Maths.
+
+Bheem        -XI B   - Cooding     - My name is Bheem. I am in class 11th. My favorite subject is Cooding.
+
+Alisha       -XI A   - Science     - My name is Alisha. I am in class 11th. My favorite subject is Science.
+
+Tanya        -XI B   - Cooding     - My name is Tanya. I am in class 11th. My favorite subject is Cooding.
+
+Jamsher      - XI C  - English     - My name is Jamsher. I am in class 11th. My favorite subject is English.
+
+Rajat        - XI C  - Hindi       - My name is Rajat . I am in class 11th. My favorite subject is Hindi.
